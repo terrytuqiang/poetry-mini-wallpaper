@@ -1,4 +1,13 @@
 
+## 🔥 新增极限挑战版：8,928 字节（8.72 KiB）内嵌 100 首诗词壁纸！
+
+受 Demoscene 极限压缩技术启发（附 10KB/96KB 3D 游戏考据），通过手写汇编 + 专用熵编码 + TinyPE 重叠头，将内嵌 100 首全量诗词的水墨壁纸 EXE 压至 **8,928 字节**（比标准汇编版缩小 41.9%）。
+
+👉 **前往 [v1.1.0-extreme 极限版 Release](https://github.com/terrytuqiang/poetry-mini-wallpaper/releases/tag/v1.1.0-extreme) 下载**（含 8,928B 全画面冠军版、9,378B 手写 LZMA 自解压壳版、9,216B 数据编码极限版及源码与考据报告包）。
+
+---
+
+
 # Poetry Mini Wallpaper · 极简单文件诗词壁纸生成器
 
 > 把内嵌的 100 首诗词直接画成一张 1920×1080 水墨宣纸壁纸并设为 Windows 桌面——**无需 Python、无需数据库、无需字体文件、无需 C 运行库（CRT）**。
